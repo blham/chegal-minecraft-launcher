@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.7.2",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.7.2.jar",
-  "sha256": "0bf5a5beefe26b08df5cfa3d5b270f2f8c18f122102ab4162d4011c7ab3b7974",
-  "size": 169450935,
-  "notes": "새 월드 (주요 강 폭 3배) · 무너지는 건축 (받침 · 낙반 · 기둥 쓰러짐 · 삐걱 예고 · 버팀 · 지진 · 깔림 킬) · 짓기 전 미리보기 (/미리보기) · 수평자 · 명소 도감 (/명소도감) · 디스코드 전황 속보 · 첨성대 은신 감지 · 알림 겹침 정리 · 왼쪽 위 알림 목록 (N) · 화면 표시 자리 · 크기 바꾸기 (K) · 요리 도구 때려서 줍기 · 실명 없앰 · 보조 모드 2.0.3",
-  "time": 1795857168
+  "version": "5.7.6",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.7.6.jar",
+  "sha256": "a2fa3f2a27f9825e39fe994db8b5a587db2d618165d5d9756f431ef925d46843",
+  "size": 170482158,
+  "notes": "런처 2.0.0 (실명 입력 없앰 · 설정에서 폴더 열기 · 안내 목차 할 수 있는 것/없는 것) · (5.7.5) 오늘의 일정 · 상단 호위 · 호랑이(새 모형 · 포효) · 산적 매복 · 불사의 토템 쿨타임 30분 · 백두산 보름달 의식 · 혼의 조각 · 현상금 뺌 · 숙련도 최고 10 · 보조 모드 2.0.5 · (5.7.4) 유령선 · 난파선 · 크라켄 · 왜구 상륙",
+  "time": 1795958087
 }
