@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.7.6",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.7.6.jar",
-  "sha256": "a2fa3f2a27f9825e39fe994db8b5a587db2d618165d5d9756f431ef925d46843",
-  "size": 170482158,
-  "notes": "런처 2.0.0 (실명 입력 없앰 · 설정에서 폴더 열기 · 안내 목차 할 수 있는 것/없는 것) · (5.7.5) 오늘의 일정 · 상단 호위 · 호랑이(새 모형 · 포효) · 산적 매복 · 불사의 토템 쿨타임 30분 · 백두산 보름달 의식 · 혼의 조각 · 현상금 뺌 · 숙련도 최고 10 · 보조 모드 2.0.5 · (5.7.4) 유령선 · 난파선 · 크라켄 · 왜구 상륙",
-  "time": 1795958087
+  "version": "5.7.7",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.7.7.jar",
+  "sha256": "8da95ff6b4460bda3a78bc2e4c3ca4ffb4031ee9a1327235d7c5b5a8fbc0d4e4",
+  "size": 170495189,
+  "notes": "런처 2.0.1: 디스코드 연결을 게임에 들어가지 않고 런처 로그인만으로 · (5.7.6) 런처 2.0.0 · (5.7.5) 일정 · 상단 · 호랑이 · 토템 의식 · 숙련도 최고 10 · 보조 모드 2.0.5",
+  "time": 1795961647
 }
