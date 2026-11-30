@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.7.8",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.7.8.jar",
-  "sha256": "ab2a450499ffa53e3039e2a2cd2a67278e11c729889b8297fe3862a9012d207b",
-  "size": 170496123,
-  "notes": "전쟁 21:00~22:30 (30분 늘림) · 토·일 낮 전쟁 15:00~16:30 · (5.7.7) 런처 2.0.1 디스코드 연결 · (5.7.5) 일정 · 상단 · 호랑이 · 토템 의식 · 숙련도 최고 10",
-  "time": 1795969513
+  "version": "5.8.0",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.0.jar",
+  "sha256": "03586ab3b94bddc944639ea4fa84557fa26f64defd2db93da27bca173b4a1164",
+  "size": 170527836,
+  "notes": "새 월드 (강가 턱 없앰) · 카트 재설계 · 카지노 안내판 (H) · 당구 · 골프 컵 · 감사 배 · 호랑이 가죽 · 슬롯 두 칸 배수 · 토템 가이드 · 런처 2.0.2 · 모드 2.0.6 (배경음 절반) · 전쟁 21:00~22:30 · 토·일 낮 전쟁",
+  "time": 1796033252
 }
