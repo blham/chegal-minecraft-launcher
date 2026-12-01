@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.8.3",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.3.jar",
-  "sha256": "0a34876d4fd1801ee54a15b4329176614fd5ac22c4cb6863e76ab6590e9c1aa0",
-  "size": 170881687,
-  "notes": "여행 퀴즈 줄임 · 산적은 내릴 수 있는 곳에만 · 토템은 의식과 전설 보급상자(10%)로만 · RPG 폭발 피해 · 쌓은 기둥 무너짐 (RPG·TNT) · 항구 다시 꾸밈 (등대·등·유리·지붕) · 컨테이너 문 판정 · 해적선 건너가기 · 항구 매표원 · 전설 안내",
-  "time": 1796088863
+  "version": "5.8.4",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.4.jar",
+  "sha256": "c98092652096c67fab8e6f42b5e1cc4e85d7c071808d6f456766d2737002a0ea",
+  "size": 170934494,
+  "notes": "트레일러는 점프로 시작 · 호랑이 공격력 두 배 · 장터 우물 조약돌 · 상점 통·상자 물건 · 런처 2.0.4 (나의 모습 가운데 · 스킨 받기 보강)",
+  "time": 1796090721
 }
