@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.8.2",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.2.jar",
-  "sha256": "6e744e88bacceea21053df01ae20d2b31c3cd1f8f601a6dae078e0c66ca71970",
-  "size": 170876400,
-  "notes": "요리 고르기 화면 새로 (옻칠 판) · 요리 중 화면 새로 · 인벤토리 아이콘 크기 맞춤 · 장신구 14개 (/장신구) · 후원 칭호 조선식 · 등깃발 높이 · 런처 2.0.3 (나의 모습 · 단축키 표) · 모드 2.0.7",
-  "time": 1796061154
+  "version": "5.8.3",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.3.jar",
+  "sha256": "0a34876d4fd1801ee54a15b4329176614fd5ac22c4cb6863e76ab6590e9c1aa0",
+  "size": 170881687,
+  "notes": "여행 퀴즈 줄임 · 산적은 내릴 수 있는 곳에만 · 토템은 의식과 전설 보급상자(10%)로만 · RPG 폭발 피해 · 쌓은 기둥 무너짐 (RPG·TNT) · 항구 다시 꾸밈 (등대·등·유리·지붕) · 컨테이너 문 판정 · 해적선 건너가기 · 항구 매표원 · 전설 안내",
+  "time": 1796088863
 }
