@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.8.4",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.4.jar",
-  "sha256": "c98092652096c67fab8e6f42b5e1cc4e85d7c071808d6f456766d2737002a0ea",
-  "size": 170934494,
-  "notes": "트레일러는 점프로 시작 · 호랑이 공격력 두 배 · 장터 우물 조약돌 · 상점 통·상자 물건 · 런처 2.0.4 (나의 모습 가운데 · 스킨 받기 보강)",
-  "time": 1796090721
+  "version": "5.8.5",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.5.jar",
+  "sha256": "2ead3997489aa7491586cd19ad8989ea13b65a7ce6e5ca26f58a659346d93ea6",
+  "size": 170953908,
+  "notes": "/시스템 (시스템 켜고 끄기 버튼) · 처음 켤 때 고른 시스템만 켜짐 (주몽의 활 · 광개토대왕의 검 · 배/기차 사건 · 길 사건 · 의식 · 요리 미니게임 · 술 · 이스터에그 · 감사 배 · 월드 보스 · 광맥) · 현상수배자 늘 빛남 · 월드 보스 강화 + 세력 보상 · 거북선 색 · 의식 재료 줄임",
+  "time": 1796193595
 }
