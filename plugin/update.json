@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "5.8.5",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-5.8.5.jar",
-  "sha256": "2ead3997489aa7491586cd19ad8989ea13b65a7ce6e5ca26f58a659346d93ea6",
-  "size": 170953908,
-  "notes": "/시스템 (시스템 켜고 끄기 버튼) · 처음 켤 때 고른 시스템만 켜짐 (주몽의 활 · 광개토대왕의 검 · 배/기차 사건 · 길 사건 · 의식 · 요리 미니게임 · 술 · 이스터에그 · 감사 배 · 월드 보스 · 광맥) · 현상수배자 늘 빛남 · 월드 보스 강화 + 세력 보상 · 거북선 색 · 의식 재료 줄임",
-  "time": 1796193595
+  "version": "6.2.2",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.2.2.jar",
+  "sha256": "863c6c9566d7ec787e44ff9e0d9f7f9ded6fd5e82fe1110f779f89e62c1ae82e",
+  "size": 170939319,
+  "notes": "신당 성(새 월드) · 지폐 → 상평통보 · 금고 없앰 · 곁가지 시스템 정리 · 수호상 체력 2500 · 성 점수 = 가진 시간 3/4 + 끝날 때 1/4 (특급 성 60) · 첫날 전쟁 30분 · 주말 낮 전쟁 30분 · 항구 화약상 (조총 · 비격진천뢰) · 조선 포구 · 픽셀 리소스팩 · 보조 모드 2.1.2",
+  "time": 1796376426
 }
