@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "6.2.3",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.2.3.jar",
-  "sha256": "6421b782693af91749ea7d7a8c4d560ec87dcd2277e4a2f8d2805d80d1044095",
-  "size": 170705796,
-  "notes": "항구 화약상이 안 생기던 것 고침 · /화약무기주기 (관리자) · 런처 2.0.5: 이야기 빼고 전쟁 화면으로",
-  "time": 1796380016
+  "version": "6.2.4",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.2.4.jar",
+  "sha256": "2ab45fe39dc9ef8bff8b67e1243ac2cd349356d41964c362ae62b4c0d10efaa1",
+  "size": 170706105,
+  "notes": "조총이 한 번에 탄환을 다 쓰고 안 맞던 것 고침 · 항구 화약상 고침 · /화약무기주기 · 런처 2.0.5",
+  "time": 1796382252
 }
