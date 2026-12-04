@@ -1,9 +1,9 @@
 {
   "type": "koreawar-plugin",
-  "version": "6.2.4",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.2.4.jar",
-  "sha256": "2ab45fe39dc9ef8bff8b67e1243ac2cd349356d41964c362ae62b4c0d10efaa1",
-  "size": 170706105,
-  "notes": "조총이 한 번에 탄환을 다 쓰고 안 맞던 것 고침 · 항구 화약상 고침 · /화약무기주기 · 런처 2.0.5",
-  "time": 1796382252
+  "version": "6.3.4",
+  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.3.4.jar",
+  "sha256": "2eb327ef7ec6009c6ad805d3462fa9ff6f08cf088173b2f172552213ccb6d41c",
+  "size": 170711333,
+  "notes": "런처 안내에서 꺼진 기능 뺌 · 같은 세력 · 동맹도 다침 · 입문 퀘스트 보상 상평통보 1 · 런처 2.0.6 스킨 고침",
+  "time": 1796396239
 }
