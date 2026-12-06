@@ -1,9 +1,9 @@
 {
  "type": "koreawar-plugin",
- "version": "6.4.7",
- "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.7.jar",
- "sha256": "96a1922857574d955eed4fb34f7806bb1153fe3ece1e5e5ee067df5bd42febe4",
- "size": 160631736,
- "notes": "지옥은 전쟁 1시간 전부터 45분 · 런처 2.0.8 (홈에 오늘 지옥 시간)",
- "time": "2026-12-06T18:05:55+09:00"
+ "version": "6.4.8",
+ "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.8.jar",
+ "sha256": "b2e3b75578ff9586e52d926cc02ff61a31f1fd7c861449bcb70ed85ec2b00112",
+ "size": 160632009,
+ "notes": "베타 테스트 판 스위치 (/베타테스트 켜기: 2일 시즌 · 3막 없음)",
+ "time": "2026-12-07T01:18:28+09:00"
 }
