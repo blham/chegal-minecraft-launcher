@@ -1,9 +1,9 @@
 {
-  "type": "koreawar-plugin",
-  "version": "6.4.4",
-  "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.4.jar",
-  "sha256": "a04c0bcb63f4d519b5692d20f91afc7d496525fb0bd423e4ab6f4207106b073a",
-  "size": 160384984,
-  "notes": "디스코드 연결 필수 · 처음 한 번만 자세한 안내 · 화면 정보 줄임 · 게임 안 모든 글씨를 마인크래프트 기본 글꼴로 · 편의성 모드: Easy Waypoints 추가, Dynamic FPS · Uku's Armor HUD 뺌 · 키 겹침 정리 (웨이포인트 R/H, 마이크 끄기 X, 카지노 안내 /카지노안내) · 보조 모드 2.1.8",
-  "time": 1796488633
+ "type": "koreawar-plugin",
+ "version": "6.4.6",
+ "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.6.jar",
+ "sha256": "1342cfd37fcce4cd18c82b10672eb051b4af05a1b6ddcc82c192b98bfcb7c598",
+ "size": 160621612,
+ "notes": "런처 2.0.7(출정 버튼 단계 안내·미리 받기) · 디스코드 채팅 웹후크 자동 설정 · 카지노 펠트 기본 글꼴",
+ "time": "2026-12-06T10:12:19+09:00"
 }
