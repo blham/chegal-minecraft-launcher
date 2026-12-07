@@ -1,9 +1,9 @@
 {
  "type": "koreawar-plugin",
- "version": "6.4.8",
- "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.8.jar",
- "sha256": "b2e3b75578ff9586e52d926cc02ff61a31f1fd7c861449bcb70ed85ec2b00112",
- "size": 160632009,
- "notes": "베타 테스트 판 스위치 (/베타테스트 켜기: 2일 시즌 · 3막 없음)",
- "time": "2026-12-07T01:18:28+09:00"
+ "version": "6.4.9",
+ "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.9.jar",
+ "sha256": "978986d890bb527b43ac016f4451e4e21924e72b6b60af36d7993f5117f67fb1",
+ "size": 160634035,
+ "notes": "지옥 용암·점적석 용암 막기 · 위더는 성벽 안 금지 · 철퇴로 수호상 못 침 · 돌풍구 금지",
+ "time": "2026-12-07T11:18:27+09:00"
 }
