@@ -1,9 +1,9 @@
 {
  "type": "koreawar-plugin",
- "version": "6.4.9",
- "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.4.9.jar",
- "sha256": "978986d890bb527b43ac016f4451e4e21924e72b6b60af36d7993f5117f67fb1",
- "size": 160634035,
- "notes": "지옥 용암·점적석 용암 막기 · 위더는 성벽 안 금지 · 철퇴로 수호상 못 침 · 돌풍구 금지",
- "time": "2026-12-07T11:18:27+09:00"
+ "version": "6.5.0",
+ "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.5.0.jar",
+ "sha256": "cbd0434902d56578d5057b04df0706a6556a167ac3959aa731dc55d1d1020eed",
+ "size": 160703413,
+ "notes": "치장품 (/치장) · 후원 4단계 (5천 · 7천 · 1만 · 2만) · 보조 모드 2.1.9",
+ "time": "2026-12-07T16:41:42+09:00"
 }
