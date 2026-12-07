@@ -1,9 +1,9 @@
 {
  "type": "koreawar-plugin",
- "version": "6.5.5",
- "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.5.5.jar",
- "sha256": "bc0af238933816b4de475b1c753d0251aea38c00e41fc30ae4ae203054469384",
- "size": 160706470,
- "notes": "베타 첫날 전쟁·지옥 없음 · 손으로 부숴도 무너짐 · 특급 성만 특산품 · /성목록 · 길 사건 보상 상평통보 · 안 쓰는 시스템 정리",
- "time": "2026-12-07T19:15:00+09:00"
+ "version": "6.6.4",
+ "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.6.4.jar",
+ "sha256": "7518d4dc27b624c299c7b23acb9581686d9fdb805f6ce08bb562d2af4b55a143",
+ "size": 160778663,
+ "notes": "숙련도 농사·요리·낚시만 · 호랑이 맞는 판정·타격감 · 무너지는 건축 스위치 셋 · 길 사건 상평통보 1개 · 호랑이 망토 뺌 · 등 장신구 위치 · 겹치는 명령 정리",
+ "time": "2026-12-07T23:55:00+09:00"
 }
