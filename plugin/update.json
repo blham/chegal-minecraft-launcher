@@ -1,9 +1,1 @@
-{
- "type": "koreawar-plugin",
- "version": "6.7.4",
- "url": "https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.7.4.jar",
- "sha256": "65b553da36a56d1e6ac4df1cdae8ef014f9c93c6f6a6f7fdaeaa834f6e468d95",
- "size": 160781067,
- "notes": "가이드 정리 · 보상·요금 상평통보 · 화약상 값↑·조총 갑옷 1/3 · 스킨 한국풍·해태·초롱 입체 · 뿅망치·고등어 타격음 · 메뉴 산수화 시조 · 화로·양조기 색",
- "time": "2026-12-08T01:14:00+09:00"
-}
+{"type":"koreawar-plugin","version":"6.7.6","url":"https://github.com/blham/chegal-minecraft-launcher/releases/download/v5.1.0/AsiaWar-6.7.6.jar","sha256":"34f99f59b2c7c4524254366b309e48604093039e2cdd402c35d3ab3c7e1bbc92","size":160781429,"notes":"산적 스위치(기본 꺼짐) · 길 사건 3000칸마다 · 호랑이는 산 · 밤에만","time":"2026-12-08T09:50:00+09:00"}
